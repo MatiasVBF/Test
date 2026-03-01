@@ -1,0 +1,53 @@
+# Simulação de Teste de Força Bruta com Medusa (Kali Linux)
+
+## 📌 Objetivo
+Demonstrar como configurar um ambiente controlado para estudar ataques de força bruta com a ferramenta **Medusa**, e aprender como proteger sistemas contra esse tipo de ameaça.
+
+---
+
+## 🛠️ Pré-requisitos
+- Kali Linux instalado em máquina virtual ou ambiente de laboratório.
+- Ferramenta Medusa (já incluída no Kali).
+- Um serviço alvo **controlado** (ex.: servidor SSH ou FTP configurado apenas para testes).
+- Lista de usuários e senhas de teste (wordlists).
+
+---
+
+## 🔍 Etapas do Laboratório
+
+1. **Configuração do Ambiente**
+   - Crie uma VM com um serviço de autenticação (ex.: SSH).
+   - Configure usuários e senhas fracas propositalmente para simulação.
+
+2. **Instalação e Verificação do Medusa**
+   ```bash
+   medusa -h
+Confirme que a ferramenta está instalada e funcionando.
+
+Preparação da Wordlist
+
+Crie um arquivo senhas.txt com senhas de teste.
+
+Crie um arquivo usuarios.txt com usuários de teste.
+
+Execução Controlada
+
+Exemplo de comando (não execute fora de ambiente autorizado):
+medusa -h 192.168.0.10 -u usuario -P senhas.txt -M ssh
+
+Esse comando tenta autenticar via SSH usando a lista de senhas fornecida.
+
+Análise dos Resultados
+
+Observe quais senhas foram quebradas.
+
+Documente o tempo e número de tentativas.
+
+🛡️ Boas Práticas de Defesa
+Use senhas fortes e únicas.
+
+Habilite autenticação multifator (MFA).
+
+Configure bloqueio após tentativas falhas.
+
+Monitore logs de autenticação.
